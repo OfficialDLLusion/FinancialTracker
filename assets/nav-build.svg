@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 34" width="184" height="34" role="img" aria-label="Build from Source">
+  <rect x="0.75" y="0.75" width="182.5" height="32.5" rx="6" fill="#0B0D13" stroke="#242B3B" stroke-width="1.5" />
+  <rect x="1.5" y="4" width="3" height="26" rx="1.5" fill="#10B981" />
+  <text x="95" y="21.5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">BUILD FROM SOURCE</text>
+</svg>

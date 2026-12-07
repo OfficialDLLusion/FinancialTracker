@@ -1,0 +1,206 @@
+/* ============================================================================
+ * A Project by Studio DLLusion (https://www.dllusion.com)
+ * Required Notice: Copyright (c) 2026 DLLusion (https://www.dllusion.com) / .keng (https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg)
+ *
+ * Created for the free community, against corporate exploitation.
+ * Studio name "DLLusion", website "www.dllusion.com", author name ".keng"
+ * and the official YouTube channel link must remain intact and unaltered
+ * in all copies and derivative works.
+ * ============================================================================ */
+
+/* Vertragsverwaltung und Kündigungsschreiben. Wird nach workspace.css geladen. */
+
+.contract-badge {
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--accent-amber);
+  color: #15181d;
+  font-size: 11px;
+  line-height: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ---------- Erinnerung nach dem Entsperren ---------- */
+.contract-reminder {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  background: var(--accent-amber-soft);
+  font-size: 13px;
+}
+.contract-reminder > svg {
+  flex-shrink: 0;
+  color: var(--accent-amber);
+}
+.contract-reminder-text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- Liste ---------- */
+.contracts-section {
+  margin: 0 0 24px;
+}
+.contracts-section h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+.contract-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 12px 16px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.contract-row:first-of-type {
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+.contract-row:last-child {
+  border-bottom: none;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+.contract-row:first-of-type:last-child {
+  border-radius: var(--radius-lg);
+}
+.contract-row.is-due {
+  box-shadow: inset 3px 0 0 var(--accent-amber);
+}
+[dir="rtl"] .contract-row.is-due {
+  box-shadow: inset -3px 0 0 var(--accent-amber);
+}
+.contract-main {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.contract-name {
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.contract-meta {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+.contract-row.is-due .contract-deadline {
+  color: var(--accent-amber);
+}
+.contract-row.is-cancelled .contract-name {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+.contract-amount {
+  text-align: end;
+  font-size: 14px;
+}
+.contract-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ---------- Formular und Schreiben ---------- */
+.contract-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+  align-items: end;
+}
+.contract-form .is-wide {
+  grid-column: 1 / -1;
+}
+.contract-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 8px;
+}
+.contract-form .field-label {
+  display: block;
+}
+.contract-form .input {
+  width: 100%;
+}
+.contract-form textarea.input {
+  height: auto;
+  padding: 8px 10px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.contract-form textarea.input:focus-visible {
+  outline: none;
+}
+.contract-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.contract-footer-start {
+  flex-basis: 100%;
+  margin-inline-end: auto;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+.contract-form input[type="date"] {
+  color-scheme: dark;
+}
+[data-theme="snow_light"] .contract-form input[type="date"] {
+  color-scheme: light;
+}
+
+/* ---------- Druck ----------
+   fluent.css sperrt jeden Druck. Nur das Schreiben darf aufs Papier, sonst nichts. */
+.letter-sheet {
+  display: none;
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  html.printing-letter,
+  html.printing-letter body {
+    display: block !important;
+    height: auto;
+    overflow: visible;
+    background: #ffffff !important;
+  }
+  html.printing-letter body > *:not(.letter-sheet) {
+    display: none !important;
+  }
+  html.printing-letter .letter-sheet {
+    display: block;
+    box-sizing: border-box;
+    padding: 25mm 20mm 20mm 25mm;
+    color: #000000;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 11pt;
+    line-height: 1.45;
+    white-space: pre-wrap;
+  }
+  .letter-sheet p {
+    margin: 0 0 10mm;
+  }
+  .letter-sheet .letter-date {
+    text-align: end;
+  }
+  .letter-sheet .letter-subject {
+    font-weight: 700;
+  }
+  .letter-sheet .letter-name {
+    margin-top: 18mm;
+  }
+}

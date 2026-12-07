@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 34" width="248" height="34" role="img" aria-label="DLLusion Official Website www.dllusion.com">
+  <rect x="0.75" y="0.75" width="246.5" height="32.5" rx="6" fill="#0B0D13" stroke="#242B3B" stroke-width="1.5" />
+  <rect x="1.5" y="4" width="3" height="26" rx="1.5" fill="#FF1E2D" />
+  <text x="128" y="21.5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">
+    <tspan fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="900">DLL</tspan><tspan fill="#FF1E2D" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="900">usion</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#E2E8F0">WWW.DLLUSION.COM</tspan>
+  </text>
+</svg>

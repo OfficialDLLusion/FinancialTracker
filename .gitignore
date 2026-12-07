@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+/target/
+/dist/
+/Setup/
+crates/fit_shell/gen/
+*.exe
+!/FiTSetup.exe
+*.patch
+
+# Local vault data that may be created next to a portable build
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.fitbackup
+*.csv
+fit.portable
+FiT_Vault/
+shell_prefs.json
+sync_events.dat
+previous_*/
+
+# Editor, OS and local tooling
+.claude/
+.agent/
+.gemini/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

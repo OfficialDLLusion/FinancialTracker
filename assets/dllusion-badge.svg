@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 32" width="380" height="32" role="img" aria-label="Studio DLLusion · www.dllusion.com · .keng">
+  <rect x="0.75" y="0.75" width="378.5" height="30.5" rx="5" fill="#0B0D13" stroke="#262C3A" stroke-width="1.5" />
+  <rect x="1.5" y="4" width="3" height="24" rx="1.5" fill="#FF1E2D" />
+  <text x="192" y="21" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700">
+    <tspan fill="#94A3B8" letter-spacing="1.0">STUDIO</tspan><tspan fill="#334155"> | </tspan><tspan fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="900">DLL</tspan><tspan fill="#FF1E2D" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="900">usion</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#10B981">www.dllusion.com</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#E2E8F0">.keng</tspan>
+  </text>
+</svg>

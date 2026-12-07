@@ -1,0 +1,519 @@
+/* ============================================================================
+ * A Project by Studio DLLusion (https://www.dllusion.com)
+ * Required Notice: Copyright (c) 2026 DLLusion (https://www.dllusion.com) / .keng (https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg)
+ *
+ * Created for the free community, against corporate exploitation.
+ * Studio name "DLLusion", website "www.dllusion.com", author name ".keng"
+ * and the official YouTube channel link must remain intact and unaltered
+ * in all copies and derivative works.
+ * ============================================================================ */
+
+/* Hauptansicht, Dialoge und Einstellungen. Wird nach studio.css geladen. */
+
+/* ---------- Kopfzeile ---------- */
+.simple-shell .simple-1win-topbar {
+  padding: 6px 20px 12px !important;
+  min-height: 0;
+  background: transparent;
+  border-bottom: none;
+  backdrop-filter: none;
+}
+.simple-1win-topbar-inner {
+  padding: 0;
+}
+.merged-cycle-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.cycle-switcher {
+  background: transparent;
+  border-color: transparent;
+}
+.merged-global-search {
+  height: 34px;
+  border-color: transparent;
+  max-width: 260px;
+}
+.merged-status-pills {
+  border-color: transparent;
+  padding: 3px;
+}
+.merged-status-pill {
+  height: 28px;
+  padding: 0 10px;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.merged-status-pill.active {
+  background: var(--bg-active);
+  box-shadow: none;
+}
+
+/* ---------- Kennzahlen ---------- */
+.simple-1win-stage.simple-sheets-stage {
+  background: transparent;
+  padding: 0 20px 20px;
+}
+.simple-kpi-ribbon {
+  background: var(--bg-surface);
+  border: none;
+  border-radius: 16px;
+  padding: 18px 22px 20px;
+}
+.simple-kpi-cells {
+  grid-template-columns: minmax(250px, 1.7fr) repeat(4, minmax(110px, 1fr));
+}
+.simple-kpi-cell {
+  border-right: none;
+  justify-content: flex-start;
+  gap: 2px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  text-align: start;
+}
+.simple-kpi-cell.is-hero {
+  padding-inline-start: 0;
+}
+.simple-kpi-hero-head {
+  justify-content: flex-start;
+  gap: 12px;
+}
+.simple-kpi-label {
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text-secondary);
+}
+.simple-kpi-value {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.simple-kpi-cell.is-salary .simple-kpi-value,
+.simple-kpi-cell.is-paid .simple-kpi-value {
+  color: var(--text-primary);
+}
+.simple-kpi-cell.is-hero .simple-kpi-value-hero {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.simple-kpi-meta,
+.simple-kpi-prior-btn {
+  font-size: 12px;
+}
+.simple-kpi-meta strong {
+  font-weight: 500;
+}
+.simple-kpi-btn.is-active {
+  box-shadow: none;
+}
+.simple-kpi-progress {
+  height: 8px !important;
+  margin: 14px 0 0 !important;
+  gap: 3px;
+  border-radius: 99px;
+  background: var(--bg-active);
+}
+.simple-pof-seg-free {
+  background: var(--bg-active);
+}
+
+/* ---------- Kategorien und nächste Fälligkeit ---------- */
+.merged-insights-bar {
+  background: transparent;
+  border-bottom: none;
+  padding: 12px 0;
+}
+.merged-cat-chip,
+.merged-upcoming-chip {
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12.5px;
+  border-color: transparent;
+  background: var(--bg-surface);
+}
+.merged-cat-chip.active {
+  background: var(--bg-active);
+  border-color: transparent;
+  font-weight: 500;
+}
+.merged-cat-amt,
+.merged-upcoming-amt,
+.merged-upcoming-title {
+  font-weight: 500;
+}
+.merged-cat-pct,
+.merged-upcoming-label,
+.merged-upcoming-when {
+  font-size: 12px;
+}
+.merged-upcoming-check {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* ---------- Listen ---------- */
+.merged-left-column {
+  background: transparent;
+  gap: 12px;
+}
+.simple-sheet {
+  background: var(--bg-surface);
+  border-radius: 16px;
+}
+.merged-pane-debts {
+  border-top: none;
+}
+.simple-sheets-split {
+  column-gap: 3px;
+}
+.simple-split-divider::before {
+  background: transparent;
+}
+.simple-sheet .simple-pane-header,
+.simple-sheet .merged-debts-header {
+  min-height: 52px;
+  padding: 10px 12px 6px 18px !important;
+  background: transparent;
+  border-bottom: none;
+}
+[dir="rtl"] .simple-sheet .simple-pane-header {
+  padding: 10px 18px 6px 12px !important;
+}
+.merged-collapse-btn {
+  margin-inline-start: -6px;
+}
+.simple-pane-title,
+.simple-pane-title.is-subs,
+.simple-pane-title.is-debts,
+.simple-pane-title.is-expenses {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.simple-section-count,
+.merged-debt-remaining-pill {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* Tabellenoptik entfällt: keine Zeilennummern, keine Spaltenlinien, kein Zebra */
+.simple-sheet .ss-idx {
+  display: none;
+}
+.simple-sub-grid,
+.simple-debt-grid {
+  grid-template-columns: 58px minmax(114px, 1.75fr) minmax(74px, 0.8fr) 88px 78px;
+}
+.simple-exp-grid {
+  grid-template-columns: 58px minmax(118px, 1.75fr) minmax(84px, 0.85fr) 92px 62px;
+}
+.ss-cell {
+  border-right: none;
+}
+.simple-sheet-colhead {
+  display: none;
+}
+.simple-sheet-quickadd {
+  min-height: 48px;
+  background: transparent;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.ss-input-cell .simple-cell-input {
+  height: 34px;
+  font-size: 13px;
+  border-color: transparent;
+}
+.ss-input-cell .simple-cell-input:focus {
+  border-color: var(--accent);
+}
+.simple-inline-add-btn {
+  width: 34px;
+  height: 34px;
+}
+.simple-sheet-row,
+.simple-sheet-row.is-zebra {
+  min-height: 46px;
+  background: transparent;
+  border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 60%, transparent);
+}
+.simple-sheet-row:last-child {
+  border-bottom: none;
+}
+.simple-sheet-row:hover {
+  background: var(--bg-hover);
+}
+.simple-sheet-row.is-selected-row {
+  background: var(--bg-hover);
+  box-shadow: none;
+}
+.simple-sheet-row.drop-before {
+  box-shadow: inset 0 2px 0 0 var(--accent);
+}
+.simple-sheet-row.drop-after {
+  box-shadow: inset 0 -2px 0 0 var(--accent);
+}
+.simple-sheet .simple-drag-handle {
+  opacity: 0;
+}
+.simple-sheet-row:hover .simple-drag-handle,
+.simple-sheet .simple-drag-handle:focus-visible {
+  opacity: 1;
+}
+.simple-sheet .simple-check-btn,
+.simple-check-inactive {
+  width: 22px;
+  height: 22px;
+  background: transparent;
+}
+.simple-sheet .simple-check-btn.checked {
+  background: var(--accent-emerald);
+}
+.simple-row-title {
+  font-size: 14px;
+}
+.ss-meta {
+  font-size: 12px;
+}
+.ss-num {
+  font-size: 14px;
+  font-weight: 500;
+}
+.ss-act {
+  padding-inline-end: 10px;
+}
+.ss-act .icon-btn {
+  width: 24px;
+  height: 24px;
+}
+.ss-cat-cell .category-picker-trigger.variant-pill {
+  border-color: transparent;
+  background: transparent;
+}
+.ss-cat-cell .category-picker-trigger.variant-pill:hover,
+.ss-cat-cell .category-picker-trigger.variant-pill.open {
+  background: var(--bg-active);
+}
+.merged-due-pill,
+.merged-paused-pill {
+  height: 20px;
+  padding: 0 8px;
+  font-size: 11.5px;
+  font-weight: 500;
+  border: none;
+}
+.merged-debt-bar {
+  height: 4px;
+}
+.simple-empty-row {
+  border: none;
+  padding: 28px 16px;
+}
+.simple-sheet-footer {
+  min-height: 46px;
+  background: transparent;
+  border-top: 1px solid var(--border-subtle);
+}
+.simple-sheet-footer .ss-check {
+  visibility: hidden;
+}
+.ss-footer-breakdown {
+  font-size: 12.5px;
+  font-weight: 400;
+}
+.ss-footer-total {
+  font-size: 14px;
+  font-weight: 600;
+}
+.merged-exp-group-header {
+  background: transparent;
+  padding: 14px 18px 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ---------- Einstellungen ---------- */
+.simple-settings-drawer {
+  border-left: none;
+}
+.simple-drawer-header {
+  background: transparent;
+  border-bottom: none;
+  padding: 22px 28px 8px;
+}
+.simple-drawer-body {
+  padding: 12px 28px 36px;
+}
+.settings-tabs {
+  border: none;
+}
+.settings-tab-btn.active {
+  background: var(--bg-active);
+  color: var(--text-primary);
+  box-shadow: none;
+}
+.settings-section-card {
+  border: none;
+  box-shadow: none;
+  border-radius: 16px;
+}
+.settings-subcard {
+  border: none;
+}
+
+/* ---------- Feinschliff ---------- */
+.simple-sheet .row-hover-actions {
+  opacity: 0;
+}
+.simple-sheet-row:hover .row-hover-actions,
+.simple-sheet-row:focus-within .row-hover-actions {
+  opacity: 1;
+}
+.simple-sheet-row .category-picker-chevron {
+  opacity: 0;
+}
+.simple-sheet-row:hover .category-picker-chevron,
+.simple-sheet-row .category-picker-trigger:focus-visible .category-picker-chevron,
+.simple-sheet-row .category-picker-trigger.open .category-picker-chevron {
+  opacity: 1;
+}
+.ss-cat-cell {
+  padding: 0 2px;
+}
+.simple-sub-grid,
+.simple-debt-grid {
+  grid-template-columns: 58px minmax(110px, 1.35fr) minmax(112px, 1fr) 84px 76px;
+}
+.simple-sheet-row,
+.simple-sheet-row.is-zebra {
+  min-height: 42px;
+}
+.simple-inline-add-btn:disabled {
+  background: var(--bg-active);
+  border-color: transparent;
+  color: var(--text-secondary);
+  opacity: 1;
+}
+.simple-inline-add-btn svg {
+  flex-shrink: 0;
+}
+.simple-inline-add-btn.btn {
+  padding: 0;
+}
+.simple-sheet .simple-pane-header .btn-sm {
+  height: 30px;
+  padding: 0 10px;
+}
+/* Schulden nur so hoch wie nötig, damit die Abos mehr Platz bekommen */
+.merged-pane-subs {
+  flex: 1 1 0;
+  min-height: 180px;
+}
+.merged-pane-debts:not(.is-collapsed) {
+  flex: 0 1 auto;
+  max-height: 46%;
+}
+.merged-pane-debts .simple-sheet-body {
+  flex: 0 1 auto;
+}
+.merged-pane-debts:not(.is-collapsed) .merged-debt-remaining-pill {
+  display: none;
+}
+.simple-kpi-btn {
+  font-size: inherit;
+  line-height: inherit;
+}
+.simple-kpi-prior-btn,
+.simple-kpi-prior-btn * {
+  color: var(--text-muted);
+  text-decoration: none;
+  border-bottom: none;
+  font-weight: 400;
+}
+.simple-kpi-prior-btn:hover * {
+  color: var(--text-primary);
+}
+.settings-section-head:last-child {
+  margin-bottom: 0;
+}
+input[type="range"],
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--accent);
+}
+
+.pill-btn.active {
+  background: var(--bg-active);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+.modal-panel .status-toggle-pill {
+  height: 40px !important;
+}
+
+/* Niedrige Fenster: Höhe den Listen geben */
+@media (max-height: 760px) {
+  .simple-kpi-ribbon {
+    padding: 8px 18px 12px;
+  }
+  .simple-kpi-cell {
+    padding-block: 2px;
+  }
+  .simple-kpi-cell.is-hero .simple-kpi-value-hero {
+    font-size: 26px;
+  }
+  .simple-kpi-progress {
+    height: 6px !important;
+    margin-top: 8px !important;
+  }
+  .merged-insights-bar {
+    padding: 8px 0;
+  }
+  .simple-1win-stage.simple-sheets-stage {
+    padding-bottom: 12px;
+  }
+  .simple-sheet .simple-pane-header,
+  .simple-sheet .merged-debts-header {
+    min-height: 40px;
+    padding-block: 4px 2px !important;
+  }
+  .simple-sheet-quickadd {
+    min-height: 40px;
+  }
+  .simple-sheet-row,
+  .simple-sheet-row.is-zebra {
+    min-height: 36px;
+  }
+  .simple-sheet-footer {
+    min-height: 34px;
+  }
+  .merged-left-column {
+    gap: 8px;
+  }
+  .lock-logo {
+    margin-bottom: 16px;
+  }
+  .lock-form {
+    margin-top: 22px;
+  }
+}
+
+/* Schmale Fenster: Namen vor Kategorien */
+@media (max-width: 1150px) {
+  .simple-sub-grid,
+  .simple-debt-grid {
+    grid-template-columns: 52px minmax(120px, 1.35fr) minmax(104px, 1fr) 80px 66px;
+  }
+  .ss-debt-top .ss-meta {
+    display: none;
+  }
+}

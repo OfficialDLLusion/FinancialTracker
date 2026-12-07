@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 204" width="1200" height="204" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">The DLLusion Pledge · www.dllusion.com</title>
+  <desc id="footerDesc">Closing studio pledge by Studio DLLusion and .keng under PolyForm Noncommercial License 1.0.0.</desc>
+  <defs>
+    <linearGradient id="footerChassis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="100%" stop-color="#0D1017" />
+    </linearGradient>
+    <pattern id="footerGrid32" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+    <linearGradient id="footerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E2D" />
+      <stop offset="50%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#1E2433" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="202" rx="14" fill="url(#footerChassis)" stroke="#1E2433" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="200" rx="13" fill="url(#footerGrid32)" />
+  <rect x="44" y="1" width="1112" height="3" fill="url(#footerBar)" />
+
+  <!-- 4 Crimson HUD Corner L Brackets -->
+  <path d="M 16 38 L 16 16 L 38 16" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1162 16 L 1184 16 L 1184 38" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 16 166 L 16 188 L 38 188" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1162 188 L 1184 188 L 1184 166" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+
+  <text x="48" y="42" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#FF1E2D">
+    THE DLLUSION PLEDGE
+  </text>
+
+  <text x="48" y="96" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="900">
+    <tspan fill="#FFFFFF">DLL</tspan><tspan fill="#FF1E2D">usion</tspan>
+  </text>
+
+  <text x="1152" y="88" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.0" fill="#10B981">
+    WWW.DLLUSION.COM · FOUNDED BY .KENG
+  </text>
+
+  <text x="48" y="130" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBD5E1">
+    A free work for the community, against corporate exploitation. Zero paywalls, zero telemetry, zero rent seeking.
+  </text>
+
+  <path d="M 2 154 L 1198 154 L 1198 190 A 12 12 0 0 1 1186 202 L 14 202 A 12 12 0 0 1 2 190 Z" fill="#06070B" />
+  <line x1="2" y1="154" x2="1198" y2="154" stroke="#1E2433" stroke-width="1" />
+
+  <text x="48" y="182" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">
+    Copyright (c) 2026 DLLusion / .keng · PolyForm Noncommercial License 1.0.0
+  </text>
+  <text x="1152" y="182" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700" fill="#E2E8F0">
+    HTTPS://WWW.DLLUSION.COM
+  </text>
+</svg>

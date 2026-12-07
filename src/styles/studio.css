@@ -1,0 +1,325 @@
+/* ============================================================================
+ * A Project by Studio DLLusion (https://www.dllusion.com)
+ * Required Notice: Copyright (c) 2026 DLLusion (https://www.dllusion.com) / .keng (https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg)
+ *
+ * Created for the free community, against corporate exploitation.
+ * Studio name "DLLusion", website "www.dllusion.com", author name ".keng"
+ * and the official YouTube channel link must remain intact and unaltered
+ * in all copies and derivative works.
+ * ============================================================================ */
+
+/* Hausstil von Studio DLLusion, wie in PWM: dunkler Grund, vertiefte Felder, grüne Linie.
+   Wird nach fluent.css geladen und nutzt nur Theme-Variablen, damit alle Themes funktionieren. */
+
+:root {
+  --titlebar-height: 40px;
+  --radius-sm: 5px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, monospace;
+}
+
+/* ---------- Titelleiste mit grüner Linie ---------- */
+.titlebar {
+  padding: 0;
+  padding-inline-start: 12px;
+  border-bottom: 3px solid var(--accent);
+}
+[data-theme="fit_dark"] .titlebar {
+  background: #000000;
+}
+.titlebar .window-btn,
+.titlebar .titlebar-icon-action {
+  height: 100%;
+}
+.titlebar .btn-sm {
+  height: 28px;
+}
+.titlebar-app-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ---------- Grundelemente ---------- */
+.btn {
+  height: 36px;
+  border-color: var(--border-strong);
+  font-weight: 600;
+}
+.btn:hover:not(:disabled) {
+  background: var(--bg-active);
+}
+.btn-primary,
+.btn-primary:hover:not(:disabled) {
+  border-color: transparent;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+.btn-ghost {
+  border-color: transparent;
+}
+.btn-sm {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+.icon-btn:hover {
+  border-color: transparent;
+}
+.field-label {
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+/* Vertiefte Felder; im Fokus grün mit doppelter Unterkante */
+.input,
+.simple-cell-input,
+.category-picker-trigger.variant-input {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  caret-color: var(--accent);
+}
+.input:focus,
+.input:focus-visible,
+.simple-cell-input:focus,
+.category-picker-trigger.variant-input.open,
+.category-picker-trigger.variant-input:focus-visible {
+  border-color: var(--accent);
+  background: var(--bg-input);
+  box-shadow: inset 0 -1px 0 0 var(--accent);
+}
+.input::placeholder,
+.simple-cell-input::placeholder,
+.simple-search-input::placeholder {
+  color: var(--text-muted);
+}
+/* FiT hat eigene Schalter zum Anzeigen der PIN. */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+input[type="range"],
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--accent);
+}
+
+.modal-panel,
+.modal-panel-wide {
+  border-color: var(--border-strong);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+}
+.error-banner {
+  border-color: color-mix(in srgb, var(--accent-coral) 40%, transparent);
+  color: var(--accent-coral);
+  font-size: 13px;
+}
+[data-theme="fit_dark"] .privacy-veil {
+  background: rgba(21, 24, 29, 0.97);
+}
+
+/* ---------- Sperrfenster, Einrichtung, Wiederherstellung ---------- */
+.unlock-stage {
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden auto;
+  padding: 20px 29px 16px;
+}
+.lock-column {
+  width: 100%;
+  max-width: 402px;
+  flex-shrink: 0;
+  margin: auto 0;
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lock-topline {
+  width: 100%;
+  max-width: 402px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lock-studio {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  opacity: 0.75;
+}
+.lock-language {
+  display: inline-flex;
+  align-items: center;
+}
+.lock-logo {
+  flex-shrink: 0;
+  margin-bottom: 18px;
+}
+.lock-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 700;
+  text-align: center;
+  text-wrap: balance;
+}
+.lock-subtitle {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--text-muted);
+  text-align: center;
+  text-wrap: balance;
+}
+.lock-steps {
+  align-self: stretch;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 18px;
+}
+.lock-steps span {
+  height: 3px;
+  background: var(--bg-active);
+}
+.lock-steps span.done {
+  background: var(--accent);
+}
+.lock-form {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+.lock-label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lock-column .field-label {
+  color: var(--text-muted);
+}
+.lock-column .input,
+.lock-column .category-picker-trigger.variant-input {
+  height: 46px;
+  padding-inline: 14px;
+  font-size: 15px;
+}
+.lock-link {
+  border: none;
+  background: none;
+  padding: 2px;
+  gap: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: 13px;
+  transition: color 110ms ease;
+}
+.lock-link:hover {
+  color: var(--text-primary);
+}
+.lock-error {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--accent-coral);
+}
+.lock-form > .lock-error {
+  margin: -6px 0;
+}
+.lock-hint {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.lock-option-row,
+.lock-actions,
+.lock-file-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lock-column .btn {
+  height: 42px;
+}
+.lock-option-row .btn,
+.lock-actions .btn-primary {
+  flex: 1 1 auto;
+}
+.lock-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.lock-file {
+  flex: 1 1 150px;
+  min-width: 0;
+  height: 42px;
+  line-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-muted);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lock-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+.lock-checks label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+.lock-checks input {
+  margin-top: 3px;
+}
+.lock-submit-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+.lock-submit {
+  width: 100%;
+  font-size: 14px;
+}
+.lock-submit svg {
+  flex-shrink: 0;
+}
+.lock-quit {
+  padding: 4px 12px;
+  font-size: 13.5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

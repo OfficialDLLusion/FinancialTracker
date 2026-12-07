@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" role="img" aria-labelledby="bentoTitle bentoDesc">
+  <title id="bentoTitle">FinancialTracker (FiT) · Core Capabilities Bento Grid</title>
+  <desc id="bentoDesc">Six core pillars of FinancialTracker (FiT) by Studio DLLusion and .keng.</desc>
+  <defs>
+    <linearGradient id="bentoChassis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="100%" stop-color="#0D1017" />
+    </linearGradient>
+    <pattern id="bentoGrid32" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+    <linearGradient id="bentoCardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10141F" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Chassis and 32px Grid -->
+  <rect x="1" y="1" width="1198" height="508" rx="14" fill="url(#bentoChassis)" stroke="#1E2433" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="506" rx="13" fill="url(#bentoGrid32)" />
+
+  <!-- 4 Crimson HUD Corner L Brackets -->
+  <path d="M 16 38 L 16 16 L 38 16" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1162 16 L 1184 16 L 1184 38" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 16 472 L 16 494 L 38 494" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1162 494 L 1184 494 L 1184 472" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+
+  <!-- Top Header Strip -->
+  <text x="44" y="42" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#10B981">
+    CORE CAPABILITIES · SIX VAULT PILLARS
+  </text>
+  <text x="1156" y="42" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">
+    STUDIO <tspan fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="900">DLL</tspan><tspan fill="#FF1E2D" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="900">usion</tspan> · WWW.DLLUSION.COM
+  </text>
+
+  <!-- Card 1: Payday Based Cycles -->
+  <g transform="translate(44, 68)">
+    <rect x="0" y="0" width="356" height="192" rx="10" fill="url(#bentoCardBg)" stroke="#22293A" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#10B981" />
+    <rect x="22" y="22" width="30" height="30" rx="7" fill="#0B241D" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+    <rect x="29" y="29" width="16" height="14" rx="2" fill="none" stroke="#34D399" stroke-width="1.5" />
+    <line x1="29" y1="34" x2="45" y2="34" stroke="#34D399" stroke-width="1.3" />
+    <text x="64" y="34" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">01 // PAYDAY ENGINE</text>
+    <text x="64" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Payday Based Cycles</text>
+    <text x="22" y="84" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Runs every ledger cycle from salary day</text>
+    <text x="22" y="104" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">to salary day with live daily allowance,</text>
+    <text x="22" y="124" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">carryover math &amp; non retroactive history.</text>
+    <rect x="22" y="148" width="174" height="24" rx="4" fill="#111623" stroke="#242C3F" stroke-width="1" />
+    <text x="109" y="164" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#34D399">EXACT CENTS ARITHMETIC</text>
+  </g>
+
+  <!-- Card 2: Subscriptions Workbench -->
+  <g transform="translate(422, 68)">
+    <rect x="0" y="0" width="356" height="192" rx="10" fill="url(#bentoCardBg)" stroke="#22293A" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#FF1E2D" />
+    <rect x="22" y="22" width="30" height="30" rx="7" fill="#210E14" stroke="#FF1E2D" stroke-opacity="0.5" stroke-width="1" />
+    <path d="M 31 35 A 7 7 0 0 1 43 32 M 43 39 A 7 7 0 0 1 31 42" fill="none" stroke="#FF6B72" stroke-width="1.6" stroke-linecap="round" />
+    <text x="64" y="34" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF6B72">02 // SUBSCRIPTIONS &amp; CONTRACTS</text>
+    <text x="64" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Recurring Bills &amp; Contracts</text>
+    <text x="22" y="84" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Monthly &amp; yearly bills, contract notice</text>
+    <text x="22" y="104" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">deadlines, ready cancellation letters,</text>
+    <text x="22" y="124" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">pause state &amp; one click settle for due items.</text>
+    <rect x="22" y="148" width="174" height="24" rx="4" fill="#111623" stroke="#242C3F" stroke-width="1" />
+    <text x="109" y="164" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#F1F5F9">CATEGORY &amp; LEXORANK</text>
+  </g>
+
+  <!-- Card 3: Debts and SEPA IBAN Guard -->
+  <g transform="translate(800, 68)">
+    <rect x="0" y="0" width="356" height="192" rx="10" fill="url(#bentoCardBg)" stroke="#22293A" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#10B981" />
+    <rect x="22" y="22" width="30" height="30" rx="7" fill="#0B241D" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+    <path d="M 37 28 L 45 33 L 29 33 Z M 31 35 V 43 M 37 35 V 43 M 43 35 V 43 M 29 45 H 45" fill="none" stroke="#34D399" stroke-width="1.4" stroke-linejoin="round" />
+    <text x="64" y="34" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">03 // CREDITOR TRACKER</text>
+    <text x="64" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Debts &amp; SEPA IBAN Guard</text>
+    <text x="22" y="84" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Installment payoff cycle progress with</text>
+    <text x="22" y="104" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">live SEPA IBAN validation, masked UI,</text>
+    <text x="22" y="124" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">&amp; 20s auto clearing clipboard copy.</text>
+    <rect x="22" y="148" width="174" height="24" rx="4" fill="#111623" stroke="#242C3F" stroke-width="1" />
+    <text x="109" y="164" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#34D399">ZERO HISTORY LEAKS</text>
+  </g>
+
+  <!-- Card 4: SQLCipher AES 256 and DPAPI -->
+  <g transform="translate(44, 282)">
+    <rect x="0" y="0" width="356" height="192" rx="10" fill="url(#bentoCardBg)" stroke="#22293A" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#FF1E2D" />
+    <rect x="22" y="22" width="30" height="30" rx="7" fill="#210E14" stroke="#FF1E2D" stroke-opacity="0.5" stroke-width="1" />
+    <rect x="31" y="36" width="12" height="9" rx="1.5" fill="none" stroke="#FF6B72" stroke-width="1.5" />
+    <path d="M 33.5 36 V 33 A 3.5 3.5 0 0 1 40.5 33 V 36" fill="none" stroke="#FF6B72" stroke-width="1.5" />
+    <text x="64" y="34" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF6B72">04 // HARDWARE BOUND CRYPTO</text>
+    <text x="64" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">SQLCipher AES 256 &amp; DPAPI</text>
+    <text x="22" y="84" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Vault keys derived via Argon2id and</text>
+    <text x="22" y="104" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">bound to your Windows user via DPAPI,</text>
+    <text x="22" y="124" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">profile symmetry &amp; strict NTFS ACLs.</text>
+    <rect x="22" y="148" width="174" height="24" rx="4" fill="#111623" stroke="#242C3F" stroke-width="1" />
+    <text x="109" y="164" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FF6B72">DUAL LAYER SEALED</text>
+  </g>
+
+  <!-- Card 5: Privacy Veil and Auto Lock -->
+  <g transform="translate(422, 282)">
+    <rect x="0" y="0" width="356" height="192" rx="10" fill="url(#bentoCardBg)" stroke="#22293A" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#10B981" />
+    <rect x="22" y="22" width="30" height="30" rx="7" fill="#0B241D" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+    <path d="M 37 28 L 44 31 V 37 C 44 41.5 41 44.5 37 46 C 33 44.5 30 41.5 30 37 V 31 Z" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="64" y="34" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">05 // ACTIVE SESSION SHIELD</text>
+    <text x="64" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Privacy Veil &amp; Auto Lock</text>
+    <text x="22" y="84" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Hides ledger contents on window unfocus,</text>
+    <text x="22" y="104" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">locks via Ctrl+L or inactivity timer,</text>
+    <text x="22" y="124" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">&amp; logs external cache file touches.</text>
+    <rect x="22" y="148" width="174" height="24" rx="4" fill="#111623" stroke="#242C3F" stroke-width="1" />
+    <text x="109" y="164" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#34D399">LOCAL GUARD LOG</text>
+  </g>
+
+  <!-- Card 6: Encrypted Backups and EU CSV -->
+  <g transform="translate(800, 282)">
+    <rect x="0" y="0" width="356" height="192" rx="10" fill="url(#bentoCardBg)" stroke="#22293A" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#FF1E2D" />
+    <rect x="22" y="22" width="30" height="30" rx="7" fill="#210E14" stroke="#FF1E2D" stroke-opacity="0.5" stroke-width="1" />
+    <rect x="30" y="29" width="14" height="16" rx="2" fill="none" stroke="#FF6B72" stroke-width="1.5" />
+    <path d="M 34 36 H 40 M 34 40 H 38" stroke="#FF6B72" stroke-width="1.5" stroke-linecap="round" />
+    <text x="64" y="34" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF6B72">06 // PORTABLE SNAPSHOTS</text>
+    <text x="64" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Encrypted Backups &amp; EU CSV</text>
+    <text x="22" y="84" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">ChaCha20Poly1305 .fitbackup snapshots</text>
+    <text x="22" y="104" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">restore on any PC, plus formula safe</text>
+    <text x="22" y="124" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">semicolon separated EU CSV exports.</text>
+    <rect x="22" y="148" width="174" height="24" rx="4" fill="#111623" stroke="#242C3F" stroke-width="1" />
+    <text x="109" y="164" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#F1F5F9">PORTABLE RECOVERY</text>
+  </g>
+</svg>

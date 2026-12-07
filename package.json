@@ -1,0 +1,32 @@
+{
+  "name": "fit-desktop",
+  "private": true,
+  "version": "1.1.1",
+  "description": "Private, offline budget tracker for Windows by Studio DLLusion (.keng). Encrypted local vault, no cloud.",
+  "homepage": "https://www.dllusion.com",
+  "author": ".keng (Studio DLLusion, https://www.dllusion.com) <358334501+OfficialDLLusion@users.noreply.github.com>",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": "https://github.com/OfficialDLLusion/FinancialTracker",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "npm run build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}

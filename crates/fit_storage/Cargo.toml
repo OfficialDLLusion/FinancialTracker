@@ -1,0 +1,19 @@
+[package]
+name = "fit_storage"
+version = "1.1.1"
+authors = [".keng (Studio DLLusion, https://www.dllusion.com)"]
+license = "PolyForm-Noncommercial-1.0.0"
+homepage = "https://www.dllusion.com"
+repository = "https://github.com/OfficialDLLusion/FinancialTracker"
+edition = "2021"
+
+[dependencies]
+fit_domain = { path = "../fit_domain" }
+rusqlite = { workspace = true }
+rusqlite_migration = { workspace = true }
+zeroize = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"

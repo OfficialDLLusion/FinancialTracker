@@ -1,0 +1,80 @@
+# ============================================================================
+# A Project by Studio DLLusion (https://www.dllusion.com)
+# Required Notice: Copyright (c) 2026 DLLusion (https://www.dllusion.com) / .keng (https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg)
+#
+# Created for the free community, against corporate exploitation.
+# Studio name "DLLusion", website "www.dllusion.com", author name ".keng"
+# and the official YouTube channel link must remain intact and unaltered
+# in all copies and derivative works.
+# ============================================================================
+
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install frontend dependencies
+        run: npm ci
+
+      - name: Verify i18n and formatting
+        run: node scripts/verify-i18n.mjs
+
+      - name: Run Rust tests
+        run: cargo test --workspace --locked
+
+      - name: Build Windows Release EXE & NSIS Installer
+        run: npm run tauri build
+
+      - name: Extract release notes from CHANGELOG.md
+        shell: pwsh
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          $tag = $env:TAG
+          $ver = $tag.TrimStart("v")
+          $content = Get-Content -Raw CHANGELOG.md
+          $pattern = "(?ms)^## Version $([regex]::Escape($ver))\r?\n(.*?)(?=^---|\z)"
+          if ($content -match $pattern) {
+            $notes = $Matches[1].Trim()
+          } else {
+            $notes = "Release $tag of FiT (FinancialTracker)."
+          }
+          Set-Content -Path release_notes.md -Value $notes -Encoding utf8
+
+      - name: Publish GitHub Release with EXE & Installer
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          $tag = $env:TAG
+          $assets = @("target/release/FiT.exe")
+          $installers = Get-ChildItem -Path "target/release/bundle/nsis" -Filter "*.exe" | ForEach-Object { $_.FullName }
+          $assets += $installers
+          $assets | ForEach-Object { "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $(Split-Path $_ -Leaf)" } | Set-Content SHA256SUMS.txt -Encoding ascii
+          $assets += "SHA256SUMS.txt"
+          gh release create $tag @assets `
+            --title "FiT $tag" `
+            --notes-file release_notes.md
